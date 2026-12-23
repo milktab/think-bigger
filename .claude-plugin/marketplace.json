@@ -1,0 +1,12 @@
+{
+  "name": "milktab",
+  "description": "think-bigger and scout: two skills for finding what's possible before settling.",
+  "owner": { "name": "milktab" },
+  "plugins": [
+    {
+      "name": "think-bigger",
+      "source": "./",
+      "description": "Two skills for finding what's possible before settling: think-bigger pushes a goal you have, scout brings back one surprise you didn't ask for."
+    }
+  ]
+}

@@ -25,12 +25,34 @@ You can't ask for what you don't know exists. The scout reads your project, look
 
 ## Install
 
-Copy the two folders inside `skills` into your personal Claude folder, then start a new session:
+In a terminal, with Claude Code installed:
 
-- **Windows:** `C:\Users\<you>\.claude\skills\`
-- **Mac and Linux:** `~/.claude/skills/`
+```
+claude plugin install think-bigger --marketplace milktab/think-bigger
+```
 
-They work in every project on that computer. You can also just say "think bigger" or "run the scout".
+Or type this inside a Claude Code session:
+
+```
+/plugin install think-bigger --marketplace milktab/think-bigger
+```
+
+Then start a new session. Both skills work in every project on that computer.
+
+If it doesn't know `--marketplace`, update Claude Code first (`claude update`).
+
+**While this repo is private,** you need to be invited to it, and signed in to GitHub with git on that computer. If the install can't reach the repo, that's the usual reason.
+
+**Using them:** say "think bigger" or "run the scout", or type `/think-bigger:think-bigger` and `/think-bigger:scout`.
+
+**Updating:**
+
+```
+claude plugin marketplace update milktab
+claude plugin update think-bigger@milktab
+```
+
+**By hand instead:** copy the two folders inside `skills` into `~/.claude/skills/` (on Windows, `C:\Users\<you>\.claude\skills\`). Then the commands are just `/think-bigger` and `/scout`. Pick one way or the other, or you'll have each skill twice.
 
 ## Good to know
 
